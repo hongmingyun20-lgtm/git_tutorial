@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-db456701-2b38-49c8-a8bc-1c1bc3872127.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 6f101b43-0bb2-4285-965f-d5d07734e4f7"
+  },
+  "pid": 21600,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1775788989180,
+  "workspaceFolders": [
+    "c:\\Users\\82103\\.copilot"
+  ],
+  "isTrusted": true
+}
